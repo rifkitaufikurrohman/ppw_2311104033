@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - MKWeb</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f5f6fb;
+        color: #222;
+      }
+      header,
+      nav,
+      #l-side,
+      #r-side,
+      footer {
+        padding: 16px;
+      }
+      header {
+        background: lightblue;
+        text-align: center;
+        font-size: 200%;
+        color: #1a2a80;
+      }
+      nav {
+        background: #344f1f;
+        text-align: center;
+      }
+      nav a {
+        color: #f4991a;
+        text-decoration: none;
+        margin: 0 12px;
+        font-weight: 600;
+        padding: 8px 12px;
+        display: inline-block;
+      }
+      .layout {
+        display: flex;
+        gap: 16px;
+        max-width: 1100px;
+        margin: 20px auto;
+      }
+      #l-side,
+      #r-side {
+        width: 20%;
+        min-height: 420px;
+        background: lightgrey;
+        border-radius: 8px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        flex-direction: column;
+        gap: 8px;
+        padding: 18px;
+      }
+      #content {
+        width: 60%;
+        background: #fff;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+      }
+      #content img {
+        width: 100%;
+        height: 400px;
+        display: block;
+        object-fit: cover;
+        border-radius: 8px;
+      }
+      footer {
+        background: lightcoral;
+        color: #fff;
+        text-align: center;
+        margin-top: 24px;
+      }
+      @media (max-width: 900px) {
+        .layout {
+          flex-direction: column;
+          padding: 12px;
+        }
+        #l-side,
+        #r-side {
+          width: 100%;
+        }
+        #content {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>HEADER</header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="registrasi.html">Registrasi</a>
+      <a href="member.html">Member</a>
+      <a href="produk.html">Produk</a>
+    </nav>
+
+    <div class="layout">
+      <aside id="l-side">
+        <strong>Populer</strong>
+        <p style="font-size: 90%; margin-top: 6px">Konten terpopuler</p>
+      </aside>
+
+      <main id="content">
+        <img src="./assets/wp-minato-1.jpg" alt="Featured Content">
+      </main>
+
+      <aside id="r-side">
+        <strong>Advertise</strong>
+        <p style="font-size: 90%; margin-top: 6px">Promo dan penawaran</p>
+      </aside>
+    </div>
+
+    <footer>footer</footer>
+  </body>
+</html>

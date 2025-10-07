@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registrasi - MKWeb</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f5f6fb;
+        color: #222;
+      }
+      header,
+      nav,
+      #l-side,
+      #r-side,
+      footer {
+        padding: 16px;
+      }
+      header {
+        background: lightblue;
+        text-align: center;
+        font-size: 200%;
+        color: #1a2a80;
+      }
+      nav {
+        background: #344f1f;
+        text-align: center;
+      }
+      nav a {
+        color: #f4991a;
+        text-decoration: none;
+        margin: 0 12px;
+        font-weight: 600;
+        padding: 8px 12px;
+        display: inline-block;
+      }
+      .layout {
+        display: flex;
+        gap: 16px;
+        max-width: 1100px;
+        margin: 20px auto;
+      }
+      #l-side,
+      #r-side {
+        width: 20%;
+        min-height: 420px;
+        background: lightgrey;
+        border-radius: 8px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        flex-direction: column;
+        gap: 8px;
+        padding: 18px;
+      }
+      #content {
+        width: 60%;
+        background: #fff;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+      }
+      h3 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+      }
+      table {
+        width: 100%;
+      }
+      table td {
+        padding: 8px;
+        vertical-align: top;
+      }
+      input[type="text"],
+      input[type="date"],
+      textarea,
+      select {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        font-family: Arial, sans-serif;
+      }
+      textarea {
+        height: 60px;
+        resize: vertical;
+      }
+      input[type="radio"],
+      input[type="checkbox"] {
+        margin-right: 5px;
+      }
+      input[type="submit"],
+      input[type="reset"] {
+        padding: 10px 20px;
+        margin: 0 5px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      input[type="submit"] {
+        background: linear-gradient(90deg, #667eea, #764ba2);
+        color: white;
+      }
+      input[type="reset"] {
+        background: #f0f0f0;
+        color: #333;
+      }
+      footer {
+        background: lightcoral;
+        color: #fff;
+        text-align: center;
+        margin-top: 24px;
+      }
+      @media (max-width: 900px) {
+        .layout {
+          flex-direction: column;
+          padding: 12px;
+        }
+        #l-side,
+        #r-side {
+          width: 100%;
+        }
+        #content {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>HEADER</header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="registrasi.html">Registrasi</a>
+      <a href="member.html">Member</a>
+      <a href="produk.html">Produk</a>
+    </nav>
+
+    <div class="layout">
+      <aside id="l-side">
+        <strong>Populer</strong>
+        <p style="font-size: 90%; margin-top: 6px">Konten terpopuler</p>
+      </aside>
+
+      <main id="content">
+        <h3>FORM REGISTRASI</h3>
+        <table>
+          <tr>
+            <td>Nama Lengkap</td>
+            <td>:</td>
+            <td><input type="text" name="nama_lengkap" /></td>
+          </tr>
+          <tr>
+            <td>Tanggal Lahir</td>
+            <td>:</td>
+            <td><input type="date" name="tanggal_lahir" /></td>
+          </tr>
+          <tr>
+            <td>Jenis Kelamin</td>
+            <td>:</td>
+            <td>
+              <input type="radio" name="jenis_kelamin" value="Laki-laki" /> Laki-laki
+              <input type="radio" name="jenis_kelamin" value="Perempuan" /> Perempuan
+            </td>
+          </tr>
+          <tr>
+            <td>Alamat</td>
+            <td>:</td>
+            <td><textarea name="alamat"></textarea></td>
+          </tr>
+          <tr>
+            <td>Agama</td>
+            <td>:</td>
+            <td>
+              <select name="agama">
+                <option value="islam">Islam</option>
+                <option value="kristen">Kristen</option>
+                <option value="hindu">Hindu</option>
+                <option value="budha">Budha</option>
+                <option value="konghucu">Konghucu</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>Hobi</td>
+            <td>:</td>
+            <td>
+              <input type="checkbox" name="hobi" value="membaca" /> Membaca
+              <input type="checkbox" name="hobi" value="menulis" /> Menulis
+              <input type="checkbox" name="hobi" value="bermain" /> Bermain
+              <input type="checkbox" name="hobi" value="berenang" /> Berenang
+            </td>
+          </tr>
+          <tr>
+            <td colspan="3" style="text-align: center;">
+              <input type="submit" value="Submit" />
+              <input type="reset" value="Reset" />
+            </td>
+          </tr>
+        </table>
+      </main>
+
+      <aside id="r-side">
+        <strong>Advertise</strong>
+        <p style="font-size: 90%; margin-top: 6px">Promo dan penawaran</p>
+      </aside>
+    </div>
+
+    <footer>footer</footer>
+  </body>
+</html>
